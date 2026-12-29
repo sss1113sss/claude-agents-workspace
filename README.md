@@ -34,6 +34,8 @@
 powershell -ExecutionPolicy Bypass -File scripts\install.ps1
 ```
 
+Или дважды щёлкните `install.cmd`.
+
 Если у вас уже есть агент с таким именем, но другим текстом, скрипт сохранит старый файл с окончанием `.bak`. Старый скилл с тем же именем он перенесёт в `.claude\skills-backup`.
 
 ## Проверка
