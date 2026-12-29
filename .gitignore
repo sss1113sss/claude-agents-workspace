@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+client_secret*.json
+token.json
+*.jks
+*.keystore
+*.p12
+*.pem
+*.bak
+.claude/settings.local.json
+__pycache__/
+node_modules/
+
+# Личные документы / personal documents
+*.pdf
+*.docx
+*.jpg
+*.jpeg
