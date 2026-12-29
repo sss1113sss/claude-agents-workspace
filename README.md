@@ -15,21 +15,26 @@
 | [grants-assistant](.claude/agents/grants-assistant.md) | ищет программы, сроки, проверяет письма | не отправляет заявки |
 | [automation-doctor](.claude/agents/automation-doctor.md) | чинит GitHub Actions, ищет утечки ключей | не запускает публикацию |
 
+## Скиллы моушн-графики
+
+В [.claude/skills](.claude/skills) лежат 15 скиллов из набора [Motion Graphics Skill Pack](https://github.com/charlie947/motion-graphics-skills) Чарли Хиллса (лицензия [MIT](.claude/skills/MOTION-GRAPHICS-LICENSE.txt)). Их использует `shorts-producer`.
+
 ## Как пользоваться
 
 Откройте эту папку в Claude Code и напишите, например:
 
 - «Пусть channel-analyst разберёт последние 10 роликов Penny»
 - «Пусть history-editor проверит факты в новом сценарии»
+- «Пусть shorts-producer сделает анимированный график для ролика Ollie»
 - «Пусть automation-doctor найдёт, почему вчера не вышел ролик»
 
-Чтобы агенты работали во всех папках на компьютере (Windows):
+Чтобы агенты и скиллы работали во всех папках на компьютере (Windows):
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\install.ps1
 ```
 
-Если у вас уже есть агент с таким именем, но другим текстом, скрипт сохранит старый файл с окончанием `.bak`.
+Если у вас уже есть агент с таким именем, но другим текстом, скрипт сохранит старый файл с окончанием `.bak`. Старый скилл с тем же именем он перенесёт в `.claude\skills-backup`.
 
 ## Проверка
 
