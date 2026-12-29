@@ -6,6 +6,7 @@
 | Задача | Агент |
 |---|---|
 | Ролики Ollie, Penny, StoryPulse | `shorts-producer` |
+| Рекламные 3D-ролики на любую тему | `ad-video-maker` |
 | Сценарии и факты What If | `history-editor` |
 | Просмотры, конкуренты, темы | `channel-analyst` |
 | Золото, бэктесты, MT5 | `trading-researcher` |
