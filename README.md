@@ -1,12 +1,13 @@
 # Claude Agents Workspace
 
-Восемь агентов [Claude Code](https://claude.com/claude-code) для реальных проектов: YouTube-каналы, исследование торговых стратегий, HTML5-игры, маркетплейс и заявки на гранты.
+Девять агентов [Claude Code](https://claude.com/claude-code) для реальных проектов: YouTube-каналы, исследование торговых стратегий, HTML5-игры, маркетплейс и заявки на гранты.
 
-*Eight Claude Code subagents, written in Russian, for YouTube automation, trading research, HTML5 games, a marketplace and grant applications.*
+*Nine Claude Code subagents, written in Russian, for YouTube automation, trading research, HTML5 games, a marketplace and grant applications.*
 
 | Агент | Что делает | Чего не делает сам |
 |---|---|---|
 | [shorts-producer](.claude/agents/shorts-producer.md) | улучшает сценарии, голос и монтаж роликов | не публикует видео |
+| [ad-video-maker](.claude/agents/ad-video-maker.md) | делает рекламные 3D-ролики по теме | не публикует и не придумывает цены |
 | [history-editor](.claude/agents/history-editor.md) | проверяет факты и текст исторических сценариев | не утверждает сценарий |
 | [channel-analyst](.claude/agents/channel-analyst.md) | объясняет просмотры, находит темы | не меняет канал |
 | [trading-researcher](.claude/agents/trading-researcher.md) | проверяет стратегии по золоту | не торгует |
