@@ -7,7 +7,7 @@
 | Агент | Что делает | Чего не делает сам |
 |---|---|---|
 | [shorts-producer](.claude/agents/shorts-producer.md) | улучшает сценарии, голос и монтаж роликов | не публикует видео |
-| [ad-video-maker](.claude/agents/ad-video-maker.md) | делает рекламные 3D-ролики по теме | не публикует и не придумывает цены |
+| [ad-video-maker](.claude/agents/ad-video-maker.md) | делает рекламные 3D-ролики по теме (Blender, Three.js) и посты к ним | не публикует и не придумывает цены |
 | [history-editor](.claude/agents/history-editor.md) | проверяет факты и текст исторических сценариев | не утверждает сценарий |
 | [channel-analyst](.claude/agents/channel-analyst.md) | объясняет просмотры, находит темы | не меняет канал |
 | [trading-researcher](.claude/agents/trading-researcher.md) | проверяет стратегии по золоту | не торгует |
